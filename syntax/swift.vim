@@ -227,6 +227,9 @@ syn match swiftNilOps
 syn region swiftReservedIdentifier oneline
       \ start=/`/ end=/`/
 
+syn match xShebang /#!.*/
+hi def link xShebang Comment
+
 hi def link swiftImport Include
 hi def link swiftImportModule Title
 hi def link swiftImportComponent Identifier
